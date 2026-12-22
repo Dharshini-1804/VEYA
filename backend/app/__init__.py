@@ -1,0 +1,1 @@
+"""VEYA API application package."""

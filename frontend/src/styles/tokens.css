@@ -1,0 +1,45 @@
+:root {
+  color-scheme: light;
+  --color-forest: #315c38;
+  --color-sage: #a9bd91;
+  --color-ivory: #f7f8f2;
+  --color-harvest: #dda66a;
+  --color-ink: #253d2b;
+  --color-secondary: #657467;
+  --color-white: #ffffff;
+  --color-border: #e2e8dd;
+  --color-mist: #edf2e8;
+  --font-sans: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+  --font-display: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+  --radius-card: 1.5rem;
+  --radius-pill: 999px;
+  --shadow-card: 0 1.5rem 4rem rgb(37 61 43 / 9%);
+  --content-width: 75rem;
+}
+
+.workspace-sign-out {
+  border: 0;
+  padding: 0.25rem 0.45rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  cursor: pointer;
+}
+
+.workspace-role-error {
+  display: grid;
+  width: min(38rem, calc(100% - 2rem));
+  min-height: 60vh;
+  align-content: center;
+  justify-items: start;
+  gap: 1rem;
+  margin-inline: auto;
+  color: var(--color-ink);
+}
+
+.workspace-role-error h1,
+.workspace-role-error p {
+  margin: 0;
+}
